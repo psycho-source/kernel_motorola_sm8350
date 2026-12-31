@@ -1895,7 +1895,7 @@ static int __do_execve_file(int fd, struct filename *filename,
 	kfree(pathbuf);
 	if (displaced)
 		put_files_struct(displaced);
-	return out_ret;
+	goto out_ret;
 
 out:
 	if (bprm->mm) {
